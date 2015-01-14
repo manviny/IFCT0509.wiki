@@ -5,8 +5,12 @@ Vamos a crear un Servidor Web con apache en una máquina virtual con Linux Ubunt
 Seguiremos los siguientes pasos:
 
 ```bash
+# refrescar listado de paquetes
 sudo apt-get update
+# actualizar paquetes
 sudo apt-get upgrade
+# isntalar apache
 sudo apt-get install apache2
+# comprobar nuestra ip
 ifconfig
 ```
